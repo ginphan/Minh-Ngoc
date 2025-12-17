@@ -1,0 +1,7 @@
+{
+    "provider": "gemini",
+    "model": "gemini-1.5-flash",
+    "api_key_env": "GOOGLE_GEMINI_API_KEY",
+    "temperature": 0.7,
+    "max_output_tokens": 1024
+}
